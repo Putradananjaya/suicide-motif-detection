@@ -1,0 +1,9 @@
+{
+    "python.pythonPath": "${workspaceFolder}/venv/bin/python3",
+    "python.analysis.extraPaths": [
+        "${workspaceFolder}"
+    ],
+    "python.autoComplete.extraPaths": [
+        "${workspaceFolder}"
+    ]
+}
